@@ -27,20 +27,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
-### 🚀 Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**galzuu**](https://github.com/buyankhishig23/galzuu) | Galzuu mobile app | Dart · Flutter |
-| [**unel-nextjs**](https://github.com/buyankhishig23/unel-nextjs) | Restaurant reviews for Unel.mn | Next.js · TypeScript |
-| [**khulan-cv**](https://github.com/buyankhishig23/khulan-cv) | Personal CV website | HTML · CSS |
-
 ### 📊 Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=buyankhishig23&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d6a82c&icon_color=d6a82c&text_color=c9d1d9&include_all_commits=true&count_private=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buyankhishig23&layout=compact&hide_border=true&bg_color=0d1117&title_color=d6a82c&text_color=c9d1d9">
-</p>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=buyankhishig23&hide_border=true&background=0d1117&ring=d6a82c&fire=d6a82c&currStreakLabel=d6a82c&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc" alt="streak">
