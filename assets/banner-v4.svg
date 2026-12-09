@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" shape-rendering="crispEdges">
+<style>
+.t{font-family:ui-monospace,'SFMono-Regular',Consolas,'Courier New',monospace}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.type{animation:w 3.2s steps(30) .3s both} @keyframes w{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+</style>
+<rect width="1200" height="220" fill="#0d1117"/><defs><pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#1b2230"/></pattern></defs><rect width="1200" height="220" fill="url(#d)"/>
+<rect x="0" y="214" width="1200" height="6" fill="#d6a82c"/>
+<text x="48" y="58" class="t" font-size="26" fill="#8b949e">Hi, I'm</text>
+<text x="48" y="116" class="t" font-size="54" font-weight="700" fill="#f0f6fc">Buyankhishig</text>
+<text x="48" y="156" class="t" font-size="22" fill="#d6a82c">ERP Developer @ Artlab · Ulaanbaatar, Mongolia</text>
+<g class="type"><text x="48" y="196" class="t" font-size="22" fill="#7ee787">&gt; building ERP systems in Java</text></g>
+<rect class="cur" x="452" y="178" width="12" height="22" fill="#7ee787"/>
+</svg>
