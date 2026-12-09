@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" shape-rendering="crispEdges">
+<style>
+.t{font-family:ui-monospace,'SFMono-Regular',Consolas,'Courier New',monospace}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.type{animation:w 3.2s steps(30) .3s both} @keyframes w{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+</style>
+<rect width="1200" height="300" fill="#0d1117"/><defs><pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#1b2230"/></pattern></defs><rect width="1200" height="300" fill="url(#d)"/>
+<rect x="0" y="294" width="1200" height="6" fill="#d6a82c"/>
+<rect x="56" y="16" width="284" height="268" fill="#d6d2ca"/>
+<image x="70" y="22" width="256" height="256" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAMAAABrrFhUAAAANlBMVEXW0sobGx86OkTzzajWpH6+jGkiIiiqoJs8PEb01rj6/P/EgGzh8PYoHBiyaFgUFBYmJi7WqCyGCEbAAAAB+klEQVR42u3ay07DMBBA0UB5CkHh/3+Wjb2xZNlxHJgk5+6qZtrOWVlNlkWSJEmSJEmSJGljD5MDAAAAAAAAABx/8cei00EAAAAAAAAAFwToXXh08fAQAAAAAAAAAIDuTncgAgAAAAAAAAD8WQAAAAAAAACAuAC3zgAAAAAAAAAA5wG4TQoAAAAAAAAAcF2AFgwAAAAAAAAAIE5PqZfOysV65/L3AAAAAAAAAADiArynPlP5dX7/rah3DgAAAAAAAABwHICy1kGoNQcAAAAAAAAAiAvw2lkJ0DsHAAAAAAAAAIgHkOt90CEvsvYBiSV6AAAAAAAAAIBugLUQAAAAAAAAAIC41Rb6SLUWrF0X/o8QAAAAAAAAAMDSOth8NWodnAAAAAAAAAAAy2EgRm+AlPPL0QIAAAAAAAAuDDAKcZrFAQAAAAAAgBMB3Af7SeWFnhvl6/Lc6PcCAAAAAAAAAP5v8RZEra2LT4cAAAAAAAAALggwuuAoxNr53SEAAAAAAAAAANMByutH5wAAAAAAAAAA8wG2/uFx37ndb5gAAAAAAAAAAKp9p6IdhGq/CwAAAAAAAAAQB6B23dZ5AAAAAAAAAEBcgPL92kFo7ecAAAAAAAAAAByEAAAAAAAAAABujAAAAAAAAAAA4gPcJz8oCQAAAAAAAABYDfALccMMTFqnZCsAAAAASUVORK5CYII="/>
+<text x="400" y="105" class="t" font-size="26" fill="#8b949e">Hi, I'm</text>
+<text x="400" y="160" class="t" font-size="54" font-weight="700" fill="#f0f6fc">Buyankhishig</text>
+<text x="400" y="200" class="t" font-size="22" fill="#d6a82c">ERP Developer @ Artlab · Ulaanbaatar, Mongolia</text>
+<g class="type"><text x="400" y="250" class="t" font-size="22" fill="#7ee787">&gt; building ERP systems in Java</text></g>
+<rect class="cur" x="804" y="232" width="12" height="22" fill="#7ee787"/>
+</svg>
